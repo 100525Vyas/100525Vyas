@@ -1,7 +1,7 @@
 # Hi, I'm Vyas Pandey
 
 **Reporting Analyst | MIS, Dashboards and Reporting Automation**
-Lucknow, India
+Gurgaon, India
 
 I turn raw retail and business data into reports people can act on.
 
@@ -13,9 +13,9 @@ I turn raw retail and business data into reports people can act on.
 
 ## Skills
 
-**Analysis:** SQL, Advanced Excel, Power Query, DAX
-**Dashboards:** Power BI, Looker Studio, Tableau (basic)
-**Automation:** Google Apps Script, Google Sheets
+- **Analysis:** SQL, Advanced Excel, Power Query, DAX
+- **Dashboards:** Power BI, Looker Studio, Tableau (basic)
+- **Automation:** Google Apps Script, Google Sheets
 
 ## Featured project
 
