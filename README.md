@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Vyas Pandey
 
-<!--
-**100525Vyas/100525Vyas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Reporting Analyst | MIS, Dashboards and Reporting Automation**
+Lucknow, India
 
-Here are some ideas to get you started:
+I turn raw retail and business data into reports people can act on.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- MIS reporting for retail operations: sales, inventory and store KPIs
+- Dashboards in Power BI, Looker Studio and Excel
+- Reporting automation with Google Sheets and Apps Script
+
+## Skills
+
+**Analysis:** SQL, Advanced Excel, Power Query, DAX
+**Dashboards:** Power BI, Looker Studio, Tableau (basic)
+**Automation:** Google Apps Script, Google Sheets
+
+## Featured project
+
+### [Retail MIS Report Automation](https://github.com/100525Vyas/retail-mis-automation)
+A daily Excel MIS report built automatically with Python, SQL and GitHub Actions, using sample data.
+
+## Experience
+
+- **Reporting Analyst**, QURBAT (June 2026 to present)
+- **MIS & Sales Reporting Officer**, Creative Consortium (April 2024 to May 2026)
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/vyaspandey) | vyaspandey124@gmail.com
