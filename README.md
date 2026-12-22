@@ -1,6 +1,7 @@
 # Hi, I'm Vyas Pandey
 
 **Reporting Analyst | MIS, Dashboards and Reporting Automation**
+
 Gurgaon, India
 
 I turn raw retail and business data into reports people can act on.
